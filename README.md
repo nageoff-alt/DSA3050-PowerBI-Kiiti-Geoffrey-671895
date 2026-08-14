@@ -90,7 +90,7 @@ Relevant crash, weather, lighting, hit-and-run and location fields were prepared
 
 The cleaned table was loaded into Power BI as:
 
-**`data`**
+**`Data`**
 
 ---
 
@@ -98,9 +98,9 @@ The cleaned table was loaded into Power BI as:
 
 ### Fact Table
 
-**`data`**
+**`Data`**
 
-The `data` table contains the individual traffic crash records and provides the main data used for analysis.
+The `Data` table contains the individual traffic crash records and provides the main data used for analysis.
 
 ### Date Table
 
@@ -118,7 +118,7 @@ Contains:
 ### Relationship
 
 ```text
-DimDate[Date] 1 ─────── * data[CrashDate]
+DimDate[Date] 1 ─────── * Data[CrashDate]
 ```
 
 ## 5. DAX
@@ -129,7 +129,7 @@ The dashboard uses meaningful DAX measures for crash, injury, fatality and hit-a
 
 ```DAX
 Total Crashes =
-DISTINCTCOUNT(data[CRASH_RECORD_ID])
+DISTINCTCOUNT(Data[CRASH_RECORD_ID])
 
 
 Counts unique crash records.
@@ -138,7 +138,7 @@ Counts unique crash records.
 
 ```DAX
 Total Injuries =
-SUM(data[INJURIES_TOTAL])
+SUM(Data[INJURIES_TOTAL])
 ```
 
 Calculates total injuries.
@@ -218,9 +218,9 @@ Calculates the average number of injuries per crash.
 
 ## 6. Dashboard
 
-The Power BI dashboard is divided into three pages to provide an overview, detailed analysis and advanced diagnostic insights.
+The Power BI dashboard is divided into 6 pages to provide an overview, detailed analysis and advanced diagnostic insights.
 
-### Page 1 – Executive Overview
+### Executive Overview
 
 Shows:
 
@@ -234,7 +234,7 @@ Shows:
 
 **Purpose:** What happened?
 
-### Page 2 – Detailed Analysis
+### Detailed Analysis
 
 Shows:
 
@@ -247,7 +247,7 @@ Shows:
 
 **Purpose:** When and under what conditions are crashes occurring?
 
-### Page 3 – Advanced / Diagnostic Analysis
+### Advanced / Diagnostic Analysis
 
 Shows:
 
