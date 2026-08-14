@@ -19,7 +19,7 @@ The analysis focuses on crash frequency, injuries, fatalities, crash types, time
 
 ### Source
 
-[https://data.cityofchicago.org/Transportation/Traffic-Crashes-Crashes]
+[https://data.cityofchicago.org/Transportation/Traffic-Crashes-Crashes/85ca-t3if/about_data]
 
 ### Why This Dataset?
 
