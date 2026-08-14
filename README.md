@@ -121,6 +121,52 @@ Contains:
 DimDate[Date] 1 ─────── * Data[CrashDate]
 ```
 
+## Dimension Table – `DimLocation`
+
+`DimLocation` provides location-related information for analysing where crashes occur.
+
+It supports analysis of geographic patterns and high-risk locations.
+
+The dimension includes location information such as:
+
+- Police beat
+- Street/location information
+- Geographic coordinates
+
+This dimension allows the dashboard to examine crash frequency and severity by location.
+
+---
+
+##  Dimension Table – `DimCrashType`
+
+`DimCrashType` contains descriptive crash classification information.
+
+It supports analysis by:
+
+- Crash type
+- First crash type
+- Damage classification
+
+This dimension allows users to compare the frequency and characteristics of different crash types.
+
+---
+
+## Dimension Table – `DimConditions`
+
+`DimConditions` contains descriptive information about the environmental and roadway conditions associated with crashes.
+
+It supports analysis of:
+
+- Weather
+- Lighting
+- Road surface condition
+- Road defects
+- Traffic control
+
+This dimension is used to investigate the conditions under which crashes occur.
+
+---
+
 ## 5. DAX
 
 The dashboard uses meaningful DAX measures for crash, injury, fatality and hit-and-run analysis.
